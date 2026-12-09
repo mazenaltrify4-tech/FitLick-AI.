@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FitLock AI</string>
+    <string name="accessibility_service_label">FitLock AI - خدمة قفل التطبيقات</string>
+    <string name="accessibility_service_description">تراقب هذه الخدمة فتح التطبيقات المختارة وتقفلها حتى تكمل التمرين المطلوب أو تحافظ على تركيزك في شاشة القراءة.</string>
+</resources>
